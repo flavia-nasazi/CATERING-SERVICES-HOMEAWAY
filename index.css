@@ -1,0 +1,80 @@
+.nav{
+    display: flex;
+    justify-items: center;
+   align-content: center;
+    align-content: center;
+}
+
+.navlogo{
+font-size: small;
+display: flex;
+background-color: blueviolet;
+}
+  .navbar{
+    margin-left: auto;
+    gap:10px;
+    display: flex;
+  }
+  .hero{
+    align-content: center;
+    background-color: darkgray;
+    justify-content: center;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   display: flex;
+   margin-top: 20px;
+  }
+
+  .hero-image{ border-radius: 10%;
+
+}
+.about1{
+    align-content: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+margin-top: 20px;
+background-color: darkgray;}
+
+    .services{
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        flex-direction: column;
+        margin-top: 20px;
+        background-color: darkgray;
+     }
+     
+.contacts{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 300px;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-left: 600px;
+    background-color: darkgray;
+}
+.whatsap{
+   width: 40px;
+   height: 50px;
+   border-radius: 100%;
+}
+
+.tiktok{
+    width: 50px;
+    height: 50px;
+}
+
+
+
+
+ 
+  
+
+    
+    
+         
+      
+      
